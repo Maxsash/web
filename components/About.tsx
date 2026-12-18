@@ -46,10 +46,6 @@ export default function About() {
           alt={`Portrait of ${site.owner}`}
           legend={{ top: `${site.owner} · ${site.title}`, bottom: site.home }}
         />
-        <figcaption className={section.caption}>
-          The drawing underneath: a photograph, engraved in the waves of Home water, the
-          studio&apos;s own sea.
-        </figcaption>
       </figure>
     </section>
   );

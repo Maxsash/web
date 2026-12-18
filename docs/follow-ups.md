@@ -134,7 +134,6 @@ Proposals from the [review](site-review.md). Start implementation only after own
 
 ## Code and tooling
 
-- [ ] Test both initial themes in `check-keyboard.mjs` ([failure](testing.md#latest-results)).
 - [ ] Remove the development sky preview after the owner's sky review.
 - [ ] Night plate tone: the night drawing keeps the old invert filter and reads slightly
       brown; consider native night colours in the SVG.

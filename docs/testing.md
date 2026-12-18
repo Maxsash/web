@@ -63,7 +63,7 @@ blocks its resources from `127.0.0.1`).
   share-card size, manifest icons, drafts and unknown pages 404, the `/work` redirect.
 - **`check-headers`**: security headers, `security.txt`, no CSP violation on the main pages.
 - **`check-keyboard`**: real Tab, Shift+Tab, Enter, Space and arrows: focus visible, on screen,
-  not covered, at least 24 px, and the main controls work.
+  uncovered, at least 24 px. Check Space and the theme label from light and dark starts.
 - **`check-creative-v2`**: content, viewports, lifecycle (pause, resume, context loss),
   shader-to-CPU parity, mobile stages, links, fallbacks, shore, theme, sound and asset sizes.
   Suites live in `tools/e2e/`. `--quick` takes fewer screenshots; `--diagnose` measures desktop
@@ -101,8 +101,7 @@ blocks its resources from `127.0.0.1`).
 ## Latest results
 
 - **19 December, 1.5.0** (isolated, Node 24). Build, types, lint, format, 173 Node tests, headers, SEO 120 and
-  creative 191 passed. Keyboard 21/22. The check expects day initially. With a dark OS theme,
-  a separate Space probe on `/sea` confirmed night → day → night with correct labels.
+  creative 191 and keyboard 23/23 passed, including both system colour schemes.
   Heading contrast passed 128 checks (lowest 5.33:1), excluding the animated sea. Measured
   [homepage type](site-review.md#brand-guardrails) at 320, 390 and 1440 px in headless Chrome.
 - **19 October, 1.5.0** navigation 3, no new note overflowed at 390 px.

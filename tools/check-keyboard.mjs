@@ -181,15 +181,28 @@ await withBrowser(
       opened === true &&
         (await evaluate("document.querySelector('#sea-studio details').open")) === false,
     );
-    await focus("[data-theme-toggle]");
-    await press("Space");
-    record(
-      "Space switches the sea to night, and the name says what it does",
-      (await evaluate("document.documentElement.dataset.studioTheme")) === "night" &&
-        /Night sea: switch to day/.test(
-          await evaluate("document.querySelector('[data-theme-toggle]').textContent"),
-        ),
-    );
+    for (const [scheme, initial, target, label] of [
+      ["light", "day", "night", "Night sea: switch to day"],
+      ["dark", "night", "day", "Day sea: switch to night"],
+    ]) {
+      await evaluate("localStorage.removeItem('studio-theme')");
+      await send("Emulation.setEmulatedMedia", {
+        features: [{ name: "prefers-color-scheme", value: scheme }],
+      });
+      await load(studio, 1280, 800);
+      const theme = () => evaluate("document.documentElement.dataset.studioTheme");
+      const start = await theme();
+      await focus("[data-theme-toggle]");
+      await press("Space");
+      record(
+        `Space switches the sea from ${initial} to ${target} and updates the label`,
+        start === initial &&
+          (await theme()) === target &&
+          (await evaluate("document.querySelector('[data-theme-toggle]').textContent")).includes(
+            label,
+          ),
+      );
+    }
     await focus("[data-shore-pause]");
     await press("Enter");
     record(

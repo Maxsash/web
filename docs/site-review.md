@@ -1,10 +1,10 @@
 # Maxsash Studio website review
 
-**Owner review pending · 19 December 2026 · [live site](https://www.maxsash.com/) v1.5.0**
+**Feedback baseline · 19 December 2026 · [live site](https://www.maxsash.com/) v1.5.0**
 
 Keep the sea. Let a shop owner or researcher identify the offer, find relevant work and
-contact Yash without exploring the sea. These [proposals](follow-ups.md#website-review)
-await owner review. Existing [decisions](decisions.md) still apply.
+contact Yash without exploring the sea. See [open tasks](follow-ups.md#website-review) and
+[current decisions](decisions.md) for implementation status.
 
 ## What people actually said
 
@@ -68,25 +68,11 @@ Phone sizes are emulated. No field speed, conversion lift or accessibility confo
 
 ### 1. The first screen
 
-**Draft for Yash to edit** (W1, W4–W9, D4–D5). Keep the mark and cutter. Try this reading order.
-
-> **Websites and web apps, built end to end.**\
-> I’m Yash. I help small businesses manage daily work and researchers turn prototypes into products.\
-> **Contact Yash** · View work\
-> Sea. Ship. _Math._
-
-Use the existing availability line next to Contact and keep backend and real-time expertise
-visible. Confirm the researcher wording with Yash. The five projects do not establish a
-researcher case study. On short screens, trim supporting copy first. Reserve space for the sail.
-Use the current Work and Contact anchors. One tap reaches the channel choices, a second opens
-email or WhatsApp. No extra form. Keep Play waves operable and visually quieter.
-
-In `components/observatory/Hero.tsx` reuse `content/site.ts`. In `Observatory.module.css`,
-give the actions their own interactive area. The intro ignores pointer events and fades.
-An invisible link must never receive focus. In staged mode test a direct Work link from Sea
-alongside the option to explore Drawing. Preserve the [approved timings](decisions.md#mobile-hero).
-If the stronger bypass still feels forced, ask the owner about native scrolling with an optional
-drawing control before changing gestures.
+W1, W4–W9 and D4–D5 informed the [service headline and shortcuts](decisions.md#structure-and-content).
+The research offer comes from the owner's description of his clients. The public projects
+do not establish a researcher case study. One tap reaches the channel choices. A second
+opens email or WhatsApp. If visitors still find the swipe sequence frustrating, ask the
+owner about native scrolling with an optional drawing control before changing gestures.
 
 ### 2. Let clients recognise their problem
 

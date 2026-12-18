@@ -72,6 +72,15 @@ export async function runStagedSea(ctx) {
     });
     await send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
   };
+  for (const id of ["work", "contact"]) {
+    await tap(`[data-hero-actions] a[href="#${id}"]`);
+    await delay(1400);
+    const arrived = await evaluate(
+      `location.hash==="#${id}" && Math.abs(document.getElementById("${id}").getBoundingClientRect().top)<40`,
+    );
+    results.push({ name: `mobile-sea-direct-${id}`, pass: arrived });
+    await load("/");
+  }
   const checkStage = async (name, index, chapter) => {
     const state = await stageState();
     results.push({

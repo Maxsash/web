@@ -8,7 +8,7 @@ way: [decisions.md](decisions.md). How it is checked: [testing.md](testing.md).
 | Route                           | What it is                                                                                                                                                                                                                       |
 | ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `/`                             | Hero sea, Work, About, Contact, notebook, shoreline footer. Dynamic: a fresh sea per visit.                                                                                                                                      |
-| `/sea`, `/sea?seed=…&version=2` | The sea studio on its own page (indexed; seeds canonicalise to `/sea`). The hero's "Make your own" opens it with the visitor's sea.                                                                                              |
+| `/sea`, `/sea?seed=…&version=2` | The sea studio on its own page (indexed; seeds canonicalise to `/sea`). The hero's "Make your own sea" opens it with the visitor's sea.                                                                                              |
 | `/?seed=…&version=2`            | A fixed, shareable sea. A seed without `version` means version 1, forever.                                                                                                                                                       |
 | `/plate?seed=…&version=2`       | Print page for one sea (`noindex`).                                                                                                                                                                                              |
 | `/blog`, `/blog/[slug]`         | The notebook: two approved essays and written posts (published indexed, drafts dev-only); listing indexed. Unknown slugs render on demand so they reach the notebook 404.                                                        |
@@ -166,7 +166,7 @@ moon hide when the sky is narrower than 1.1:1, where they would sit behind the t
 
 On desktop the hero is 180svh (at least 1,100 px; 170svh in a narrow window) and scroll maps
 continuously to progress 0–1 (sea, structure, drawing); the reveal is
-`(progress − 0.14) / 0.75`, and the text has two layers, the intro and the end ("Look closer").
+`(progress − 0.14) / 0.75`, and the text has two layers, the intro and the drawing ("Six waves, one sea").
 When the primary pointer is coarse, the hero is staged instead: Sea (0) and Drawing (1), one
 stage per vertical swipe (≥ 35 px, 1.25× vertical dominance) or button, and the next swipe
 after Drawing scrolls into Work (`site.afterHero`). Sea → Drawing eases out over 1,800 ms
@@ -181,13 +181,13 @@ swipe past Drawing and scrolling outside that region stay native.
 
 ### Hero controls and short screens
 
-The stage grid reserves the larger of the authored copy offset or the header's actual
-height plus its bottom margin. The intro, and the drawing copy on narrow/short screens,
-therefore stay below the controls even when they wrap. The secondary seed link stays
-clear of the pause/stage controls and hides below 620 px viewport height; the shore's
-colophon still links `/sea`. Mobile title sizing also accommodates larger text. Narrow headers place the brand
-and wave pill in the first row, navigation in the second; the name can wrap. Short wide
-screens use one header row and put the offer beside the title. Approved sea timings stay.
+The grid reserves the header height above the service headline. Narrow layouts put navigation
+under the brand and sound control. The pitch and availability line give way on short screens.
+The links in `[data-hero-actions]` receive pointer events over the canvas and use native
+`#work` and `#contact` anchors. Below 25% intro opacity they and the seed link are inert.
+The desktop View work rail takes over after Sea. Touch keeps the stage controls.
+The seed link hides at heights up to 620 px (700 px on narrow phones). The shore links
+to `/sea` at every size. [Stage timings](decisions.md#mobile-hero) stay fixed.
 
 ### Browser bars
 

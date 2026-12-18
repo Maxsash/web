@@ -100,24 +100,24 @@ blocks its resources from `127.0.0.1`).
 
 ## Latest results
 
-- **19 December, 1.5.0** (isolated, Node 24). Build, types, lint, format, 173 Node tests, headers, SEO 120 and
-  creative 191 and keyboard 23/23 passed, including both system colour schemes.
-  Heading contrast passed 128 checks (lowest 5.33:1), excluding the animated sea. Measured
-  [homepage type](site-review.md#brand-guardrails) at 320, 390 and 1440 px in headless Chrome.
+- **19 December, 1.6.0** (isolated, Node 24). Build, types, lint, format, 173 Node tests,
+  headers, SEO 120, creative 193 (including direct Work and Contact taps), keyboard 23/23,
+  sky theme 12 and software fallback passed. Ship 36/36 and gull 47/47 on final enlarged type.
+- **19 December, 1.5.0** heading contrast 128 (lowest 5.33:1), excluding the animated sea.
+  [Baseline typography](site-review.md#brand-guardrails) measured at 320, 390 and 1440 px.
 - **19 October, 1.5.0** navigation 3, no new note overflowed at 390 px.
 - **19 October, 1.4.1:** taps at 4× CPU 0.05–0.08 s on 4G and 3G (were 0.5 s and 1 s).
 - **19 October, 1.4.0** (isolated production build on the Mac, Node 24.21):
-  `check-browser-bars` 30/30 and `check-sky-theme` 12 cases, both on the Open water palette.
+  `check-browser-bars` 30/30 on the Open water palette.
 - **17 October, 1.4.0:** acquisition 6, telemetry 20 and replay 38, provider traffic
   intercepted; all seven live acquisition queries run without warnings. No synthetic events.
 - **17 October, 1.3.0** (sandbox with local copies of the same font faces): studio plate 8,
   drawing labels.
 - **17 October, 1.2.0:** privacy controls inspected at 390×844; native select, Tab/Space
   refusal and no horizontal overflow verified. Real production replay ingestion unverified.
-- **14 October, 1.0.0:** `check-ship` 36/36.
 - **12 October:** `check-moon`, `check-moon-detail`, `check-moon-sea`, `check-stars`,
-  `check-planets`, `check-software-fallback`; `check-dev-sky` before the Moon map was cropped.
-- **11 October:** `check-gull` (47), `check-sound`.
+  `check-planets`; `check-dev-sky` before the Moon map was cropped.
+- **11 October:** `check-sound`.
 
 **Production, public reads:** 19 Dec, footer 1.5.0 (`ad42298`), [sitemap](seo-and-sharing.md#current-state) and Notebook listing verified. 17 Oct:
 enabled India replay policy, 10% sampling and 30 April expiry verified; actual live recording

@@ -58,7 +58,7 @@ for "Play waves". Open ideas are in [follow-ups.md](follow-ups.md).
 | Hero        | Scroll from sea to drawing      | nib trill, one per 1/60 of the reveal (`draw`) |                                            | `OceanScene.tsx`                           |
 | Hero        | Phone: swipe a stage            | swell, 10 ms buzz (`swipe`) |                                                               | `OceanScene.tsx`                           |
 | Hero, shore | Still or resume the sea, shore  | wind drops, rises (`still`, `stir`) |                                                       | `OceanScene.tsx`, `Shoreline.tsx`          |
-| Hero        | "Make your own"                 | rope pulled taut (`rope`) | Nav underlines draw in left to right and retract                | `Hero.tsx`, `Observatory.module.css`       |
+| Hero        | "Make your own sea"             | rope pulled taut (`rope`) | Nav underlines draw in left to right and retract                | `Hero.tsx`, `Observatory.module.css`       |
 | Sections    | A section's kicker arrives      |                           | Kicker types in; the heading under it stays at full contrast    | `Kicker.tsx`, `Section.module.css`         |
 | Work        | Hover a project image           | paper slide (`slide`)     | The plate lifts 4 px; its head rule inks in                     | `ProjectFeature.tsx`, `Work.module.css`    |
 | Work        | A system drawing arrives        | pen, box by box (`drawing`) | Boxes ink in one by one, then the arrows draw along the data | `SystemPlate.tsx`, `Work.module.css`       |

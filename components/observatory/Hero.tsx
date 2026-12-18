@@ -14,7 +14,7 @@ export default function Hero({ edition }: { edition: SeaEdition }) {
     <section
       className={styles.story}
       data-observatory
-      aria-label="From open water to its mathematical construction"
+      aria-label="Maxsash Studio and the sea behind it"
     >
       <div className={styles.stage} data-gull-sky data-bar-tint>
         <div className={styles.fallback} aria-hidden="true">
@@ -48,38 +48,33 @@ export default function Hero({ edition }: { edition: SeaEdition }) {
         </header>
         <OceanScene key={edition.seed} edition={edition} />
         <div className={styles.intro}>
-          <p className={styles.eyebrow}>Backend & real-time systems</p>
+          <p className={styles.eyebrow}>Open to freelance work</p>
           <h1>
-            <span>Sea.</span>
-            <span>Ship.</span>
-            <span>
-              <em>Math.</em>
-            </span>
+            <span>{sentenceCase(site.offer)},</span> <span>{site.promise}.</span>
           </h1>
-          <p>
-            {sentenceCase(site.offer)},
-            <br />
-            {site.promise}.
-            <br />
-            Open to freelance work. By Yash.
+          <p className={styles.pitch}>
+            I’m Yash. I build tools for small businesses and help researchers bring prototypes
+            online.
+            <span> I specialise in backend and real-time systems.</span>
           </p>
+          <div className={styles.actions} data-hero-actions>
+            <a href="#contact">Contact Yash</a>
+            <a href={`#${site.afterHero.id}`}>View {site.afterHero.label} ↓</a>
+          </div>
         </div>
         <PageLink
           className={styles.sceneMeta}
           href={`/sea?seed=${edition.seed}&version=${edition.version}`}
           data-press="rope"
         >
-          Authored sea / {edition.seed}
           <span>
-            Make your own <span aria-hidden="true">→</span>
+            Sea. Ship. <em>Math.</em>
           </span>
+          Make your own sea <span aria-hidden="true">→</span>
         </PageLink>
         <div className={styles.end}>
-          <h2>
-            Look closer. <br />
-            Keep going.
-          </h2>
-          <p>Every finished thing has a drawing underneath. This is where I keep mine.</p>
+          <h2>Six waves, one sea.</h2>
+          <p>The same maths draws the water and moves the boat.</p>
         </div>
         <div className={styles.chapterRail}>
           <a href={`#${site.afterHero.id}`}>

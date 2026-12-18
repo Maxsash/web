@@ -25,7 +25,7 @@ How the code is built: [architecture.md](architecture.md).
 
 - **One brand everywhere, from the site's own sources** (owner, 11 October 2026). Icons keep
   the mark's geometry in hero cream `#F5F0DF` on sea `#1C6894`. The default share card
-  is the live hero (Home water sea and cutter, Montagu Slab headline, the offer). Social
+  keeps the original Home water artwork, studio signature and offer. Social
   images use the same captures and fonts; profile copy reuses the site's lines verbatim, with
   real figures only and the phone number only inside the WhatsApp link. The kit lives beside
   the repo in `../brand/`. The manifest uses `display: browser` because the site is a
@@ -145,7 +145,7 @@ How the code is built: [architecture.md](architecture.md).
   Contact; the blog's nav derives from it. Kickers are named, not numbered.
 - **The sea studio has its own page, `/sea`** (owner, 11 October 2026: "this playground is
   adding confusion to the homepage"). It opens with "Make your own sea.", a plain paragraph
-  and three numbered steps matching the controls. The hero's "Make your own →", the print page
+  and three numbered steps matching the controls. The hero's "Make your own sea →", the print page
   and the shore's colophon link it; "Sail this sea →" opens the homepage with the seed.
 - **The shore holds the studio's channels, About holds the person's** (owner, 11 October 2026).
   Contact offers WhatsApp beside the email; the shore and the Notebook footer list WhatsApp,
@@ -159,13 +159,13 @@ How the code is built: [architecture.md](architecture.md).
 - **Elsewhere is gone.** Its links live in About; the shore shows the email and the studio's
   channels, so every page ends with a way to write. Its compass moved into the home Notebook
   band (desktop only, 72rem and up).
-- **One offer: websites and web apps, built end to end** (the owner's choice, 9 October 2026,
-  plainer than "web products"). One source: `site.offer` and `site.promise`. Backend and
-  real-time work is one line in Contact, not a second service. The hero says "Open to
-  freelance work".
-- **Make backend credibility explicit** (owner, 11 October 2026). Hero and metadata name
-  backend and real-time systems. Show mechanisms, tradeoffs and known production evidence; no
-  superlatives or invented operational metrics.
+- **Lead with the offer** (owner requested the feedback pass, 19 December 2026).
+  Visitors remembered the sea and missed what they could commission. The headline uses
+  `site.offer` and `site.promise`. Contact Yash and View work skip the drawing directly.
+  “Sea. Ship. Math.” signs the sea link. Supporting lines yield space on short screens.
+- **Backend credibility** (owner, 11 October 2026). Name backend and real-time systems in
+  the wide hero, metadata and Contact. Keep the case studies concrete, with real tradeoffs
+  and production evidence. Never invent performance or customer figures.
 - **Work shows five projects** (owner, 9 October 2026). Client work: Velora Rights as the lead
   spread, then business operations and real-time intrusion detection (order from 10 October:
   closest to what a small-business client buys). Then "Of my own": the wedding platform, then

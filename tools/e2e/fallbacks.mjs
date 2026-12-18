@@ -27,7 +27,7 @@ export async function runFallbacks(ctx) {
   results.push({
     name: "no-js-content",
     pass: await evaluate(
-      "document.querySelector('h1')?.textContent.includes('Sea.') && document.querySelector('a[href=\"/blog\"]')!==null && document.querySelectorAll('#work').length===1 && !document.querySelector('canvas[data-ocean]').dataset.renderer",
+      "document.querySelector('h1')?.textContent.includes('Websites and web apps') && document.querySelector('a[href=\"/blog\"]')!==null && document.querySelectorAll('#work').length===1 && !document.querySelector('canvas[data-ocean]').dataset.renderer",
     ),
   });
   await send("Emulation.setScriptExecutionDisabled", { value: false });

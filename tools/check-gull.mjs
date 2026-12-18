@@ -39,7 +39,7 @@ const probe = `(()=>{
   for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++)if(pixels[(y*canvas.width+x)*4+3]>48){left=Math.min(left,x);right=Math.max(right,x);bottom=y;}
   const range=document.createRange();range.selectNodeContents(button.firstChild);
   const label=range.getBoundingClientRect();
-  const text=[...copy.querySelectorAll('p,h1 span,h2')].flatMap(e=>{
+  const text=[...copy.querySelectorAll('p,h1 span,h2,[data-hero-actions] a')].flatMap(e=>{
     const selection=document.createRange();selection.selectNodeContents(e);
     return [...selection.getClientRects()].filter(r=>r.width>1&&r.height>1).map(r=>({left:r.left,right:r.right,top:r.top,bottom:r.bottom}));
   });

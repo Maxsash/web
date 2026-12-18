@@ -41,7 +41,10 @@ await withBrowser({ name: "software", flags: NO_GPU_FLAGS }, async ({ send, eval
     check(`${name}: scene is marked as fallback`, state.rendering === "fallback", state.rendering);
     check(`${name}: nothing was drawn`, state.draws === null, String(state.draws));
     check(`${name}: the static plate stays visible`, state.plate === "visible", state.plate);
-    check(`${name}: the page stays readable`, Boolean(state.heading?.includes("Sea.")));
+    check(
+      `${name}: the page stays readable`,
+      Boolean(state.heading?.includes("Websites and web apps")),
+    );
     check(`${name}: the pause button is disabled`, state.pauseDisabled === true);
   }
 });

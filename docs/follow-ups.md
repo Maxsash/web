@@ -4,20 +4,17 @@ Record outcomes and remove completed tasks. Reliability and discovery come befor
 
 ## Website review
 
-Proposals from the [review](site-review.md). Start implementation only after owner review.
+The [review](site-review.md) records the 1.5.0 baseline. The owner authorised implementation.
 
-- [ ] **Owner first.** Approve or amend the audience, service headline, Contact priority and
-      Work shortcut. Decide which live notes need rewriting or temporary notices now.
-- [ ] **Baseline.** Give five fresh readers including owners and researchers five seconds on
+- [ ] **Owner.** Decide which live notes need rewriting or temporary notices now.
+- [ ] **Reader check.** Give five fresh readers including owners and researchers five seconds on
       home. Ask what they can hire Yash for, then have them find related work and a way to write.
       Record confusion, taps and wrong turns without prompting them about the sea.
 - [ ] **Quick edits** (each estimated under an hour before QA). Shorten Work, lead About with
       direct access to Yash and replace generic card copy with the existing evidence.
 - [ ] Test the [type and colour proposal](site-review.md#brand-guardrails) with existing fonts.
-- [ ] **First build.** Implement the [hero proposal](site-review.md#1-the-first-screen).
-      Keep Work and Contact reachable in one tap from Sea. Verify both at 320 × 568,
-      390 × 844, landscape and desktop, with keyboard, zoom, reduced motion, no WebGL,
-      day and night. Check moving backgrounds and focus during the transition.
+- [ ] On physical phones try both shortcuts from Sea with enlarged text, bright water,
+      day and night, landscape and reduced motion. Check that the sail clears the links.
 - [ ] **Second build.** Put proof before diagrams. At 390 × 844 the first client outcome
       and case link should fit in the first Work viewport. Check all five case links.
 - [ ] **Validate.** Run [core checks](testing.md#rules), heading contrast, drawing labels and

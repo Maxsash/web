@@ -119,6 +119,9 @@ export default function OceanScene({ edition }: { edition: SeaEdition }) {
     ].map((classes) =>
       classes.flatMap((name) => Array.from(scene.querySelectorAll<HTMLElement>(`.${name}`))),
     );
+    const introLinks = scene.querySelectorAll<HTMLElement>(
+      "[data-hero-actions], ." + styles.sceneMeta,
+    );
     const lastOpacity = opacityGroups.map(() => -1);
     const updateScroll = () => {
       lastScrollY = window.scrollY;
@@ -126,6 +129,9 @@ export default function OceanScene({ edition }: { edition: SeaEdition }) {
       progress = staged ? stageProgress : clamp01((lastScrollY - start) / distance);
       layerOpacities(progress).forEach((opacity, i) => {
         if (opacity === lastOpacity[i]) return;
+        if (i === 0 && opacity < 0.25 !== lastOpacity[i] < 0.25) {
+          for (const link of introLinks) link.inert = opacity < 0.25;
+        }
         lastOpacity[i] = opacity;
         opacityGroups[i].forEach((element) => {
           element.style.opacity = String(opacity);

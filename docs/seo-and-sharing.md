@@ -20,7 +20,7 @@ What is in place, and what only the owner can do. The crawler checks are `tools/
   screenshot by hand (`magick <shot> -gravity north -crop 1200x630+0+0`, or fit with the edge
   colour when a crop would cut text, as for the wedding site). **Publishing a post needs its
   card**, and a card is recaptured when its drawing or the palette changes. Other pages use `site.shareImage` (`/images/studio-card-v2.jpg`, 1200 × 630,
-  117 KB): the live hero's sea, cutter, headline and offer, rendered by the brand kit
+  117 KB): the original sea, cutter, studio signature and offer, rendered by the brand kit
   (`../brand/`). WhatsApp needs it under 600 KB (`check-seo` asserts it). Bump the version in
   the filename when it changes so crawlers fetch it fresh.
 - **Icons and manifest.** SVG, ICO (16–64), Apple 180 and manifest 192/512/maskable icons are

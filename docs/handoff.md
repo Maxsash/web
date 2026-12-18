@@ -9,19 +9,26 @@ commits on main for this session. No branches or pushes. Production remains at 1
 Keep the sea, make the offer and contact paths obvious, then bring project results forward.
 Article rewrites and withdrawals remain for the owner.
 
-## First screen in progress
+## First screen
 
-Keyboard passed all 23 checks, including both system preferences. The hero layout needs
-verification on phone and desktop before committing. Stop the review server and remove `/private/tmp/maxsash-home.AbioKc` after verification.
+The system theme checks are committed at `eb48b6d`. The hero now leads with the service
+and links directly to Contact and Work. Phone checks prompted a tighter header at larger text
+sizes. The [checks](testing.md#latest-results) passed. Work and the Notebook index are
+next in a separate commit. Stop the local server
+and remove `/private/tmp/maxsash-home.AbioKc` after the review builds.
 
 ## Suggested commit
 
 ```text
-test: check keyboard theme switching from both system preferences
+feat: lead with the studio offer and direct links to contact and work
 
-Exercise light and dark explicitly so a night start can reveal a real
-regression. All 23 keyboard checks passed against the isolated 1.5.0 build.
+Make the services legible without requiring visitors to scroll through the drawing.
+Preserve the sea, the signature and the approved mobile stages. Verified both shortcuts,
+193 creative cases and 23 keyboard checks. After adjusting the large-text layout,
+all 36 ship and 47 gull checks passed.
 ```
+
+Tag with `git tag -a v1.6.0 -m "Maxsash Studio 1.6.0"`.
 
 ## Standing context
 

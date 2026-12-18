@@ -3,6 +3,14 @@
 Every version of the site, newest first. Versions follow
 [Semantic Versioning](https://semver.org/); the rules are in [AGENTS.md](AGENTS.md#versioning).
 
+## 1.6.0 — 2026-12-19
+
+### Changed
+
+- The homepage leads with the studio’s services. Contact Yash and View work are available
+  before the sea turns into a drawing. Larger navigation and controls make the shortcuts
+  easier to read on a phone.
+
 ## 1.5.0 — 2026-10-19
 
 ### Added

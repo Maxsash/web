@@ -1,8 +1,29 @@
 # Follow-ups
 
-Every open task and idea. Delete an item once it is done and its outcome is recorded where it
-belongs ([decisions.md](decisions.md), [architecture.md](architecture.md) or
-[testing.md](testing.md)). Reliability and discovery come before decorative additions.
+Record outcomes and remove completed tasks. Reliability and discovery come before decoration.
+
+## Website review
+
+Proposals from the [review](site-review.md). Start implementation only after owner review.
+
+- [ ] **Owner first.** Approve or amend the audience, service headline, Contact priority and
+      Work shortcut. Decide which live notes need rewriting or temporary notices now.
+- [ ] **Baseline.** Give five fresh readers including owners and researchers five seconds on
+      home. Ask what they can hire Yash for, then have them find related work and a way to write.
+      Record confusion, taps and wrong turns without prompting them about the sea.
+- [ ] **Quick edits** (each estimated under an hour before QA). Shorten Work, lead About with
+      direct access to Yash and replace generic card copy with the existing evidence.
+- [ ] Test the [type and colour proposal](site-review.md#brand-guardrails) with existing fonts.
+- [ ] **First build.** Implement the [hero proposal](site-review.md#1-the-first-screen).
+      Keep Work and Contact reachable in one tap from Sea. Verify both at 320 × 568,
+      390 × 844, landscape and desktop, with keyboard, zoom, reduced motion, no WebGL,
+      day and night. Check moving backgrounds and focus during the transition.
+- [ ] **Second build.** Put proof before diagrams. At 390 × 844 the first client outcome
+      and case link should fit in the first Work viewport. Check all five case links.
+- [ ] **Validate.** Run [core checks](testing.md#rules), heading contrast, drawing labels and
+      real phone swipes. Repeat with five new readers. Aim for four who name the service
+      and find contact unaided. Compare [journeys](telemetry.md) excluding testers and owners.
+      Count actual enquiries separately. Revisit forced scrolling if people still get stuck.
 
 ## Owner
 
@@ -11,16 +32,16 @@ belongs ([decisions.md](decisions.md), [architecture.md](architecture.md) or
       ([telemetry-setup.md](telemetry-setup.md)).
 - [ ] Optional: report the stalling Vercel ranges to Vercel Support
       ([evidence](seo-and-sharing.md#owner-setup)).
-- [ ] Bing, after 1.4.2 is live: Live URL test for Velora Rights (expect indexing allowed),
+- [ ] Bing Live URL test for Velora Rights (expect indexing allowed),
       then Request indexing for it and Business Operations; later its AI Performance report
       ([seo-and-sharing.md](seo-and-sharing.md#current-state)).
 - [ ] LinkedIn warns that both original essays' descriptions are under 100 characters.
 - [ ] Read the five case studies (`content/work/*.md`, drafted in the owner's first person
       from the portfolio and his figures) and edit them into his own voice. Each keeps "The
       brief" first and "The outcome" last and reads in 2–5 minutes.
-- [ ] Review the seven notes published in 1.5.0 (`content/posts/02`–`08`) in your own voice
-      before releasing; then Request indexing for them in Search Console and Bing. A new post
-      needs its card from `tools/capture-cards.mjs`.
+- [ ] Apply the [Notebook plan](site-review.md#3-put-yashs-voice-back-in-the-notebook)
+      to notes 01–08 and check the essays separately. Request indexing for approved revisions
+      in Search Console and Bing. Recheck the 1.5.0 share cards in LinkedIn Post Inspector.
 - [ ] Social content: Instagram and LinkedIn posts and banners from the brand kit
       (`../brand/`); only real projects, nothing invented.
 - [ ] The portfolio's `AGENTS.md` still lists deep links from maxsash.com, which now links only
@@ -29,9 +50,8 @@ belongs ([decisions.md](decisions.md), [architecture.md](architecture.md) or
 
 ## Investigate
 
-- [ ] **Phone length.** Smooth, but somewhat long on the owner's iPhone. After three cards and
-      two rows: phone 14.7 screens, Work 4.8, Contact at 8.1; the remaining weight is the hero
-      (1.7 screens) and three plates. Keep the approved stage timings.
+- [ ] **Phone length.** Recheck after the Work changes. Earlier baseline was 14.7 screens,
+      Work 4.8 and Contact at 8.1. The owner's iPhone felt smooth but long.
 - [ ] **Performance.** Field data first (none yet). Then, from the owner's traces: four blocking
       CSS files (23 KiB, est. 310–410 ms), Math render delay varying 620–1630 ms, a first-run
       TBT outlier (330 ms against 50/140), unused JS 54 KiB, legacy JS 14 KiB. Trace before
@@ -48,15 +68,15 @@ belongs ([decisions.md](decisions.md), [architecture.md](architecture.md) or
       TalkBack, Safari Reader), and the "Opening page…" badge with VoiceOver.
 - [ ] Replay on the owner's iPhone and Android: controls, readability and animation cost;
       headless browser checks do not qualify physical-device performance.
-- [ ] Feedback on real hardware: speakers and headphones, Android vibration and taps.
+- [ ] Check speakers, headphones, Android vibration and taps. Identify the cue described as
+      typing before trying alternative sounds ([review](site-review.md#brand-guardrails)).
 - [ ] A real print of a sea plate on paper.
 
 ## Telemetry recordings
 
-- [ ] 1.4.0 is live; verify a real tagged Instagram/WhatsApp/LinkedIn visit in the
+- [ ] Verify a real tagged Instagram/WhatsApp/LinkedIn visit in the
       [Acquisition dashboard](https://eu.posthog.com/project/306242/dashboard/1031898), then
       confirm contact attribution when real activity exists. Do not invent visits for QA.
-
 - [ ] Production replay is enabled: confirm a real voluntary recording arrives and has
       30-day retention; owner review remains necessary.
 - [ ] Before release, verify PostHog provider terms/DPA status and the configured production
@@ -114,6 +134,7 @@ belongs ([decisions.md](decisions.md), [architecture.md](architecture.md) or
 
 ## Code and tooling
 
+- [ ] Test both initial themes in `check-keyboard.mjs` ([failure](testing.md#latest-results)).
 - [ ] Remove the development sky preview after the owner's sky review.
 - [ ] Night plate tone: the night drawing keeps the old invert filter and reads slightly
       brown; consider native night colours in the SVG.

@@ -13,8 +13,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Before a creative change, read the sections of `docs/decisions.md` and
 `docs/architecture.md` that cover the area. The confirmed direction is A for the main
 website, B for the blog, and C as an optional Easter egg. Make creative changes directly in
-the main site. Do not create sample routes or a separate review gallery. Do not claim
-unperformed checks.
+the main site. Do not create sample routes or a separate review gallery. Do not claim unperformed checks.
 
 # Documentation is king
 
@@ -35,6 +34,7 @@ Each document has one job and a line budget:
 | `docs/testing.md`          | How to verify, what each check covers, its latest result, the gaps   | 200   |
 | `docs/sky.md`              | How the sky is drawn, its accuracy, sources and budgets              | 180   |
 | `docs/feedback.md`         | What answers each visitor action, and how to change it               | 160   |
+| `docs/site-review.md`      | Visitor critiques, design assessment and proposals for owner review  | 140   |
 | `docs/seo-and-sharing.md`  | Search, link cards and the owner's account setup                     | 120   |
 | `docs/telemetry.md`        | The analytics contract, its data boundaries and how to read it       | 120   |
 | `docs/telemetry-setup.md`  | Analytics configuration, dashboards and release checks               | 80    |

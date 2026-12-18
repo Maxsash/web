@@ -100,12 +100,12 @@ blocks its resources from `127.0.0.1`).
 
 ## Latest results
 
-Each check appears once, under the date it last passed; move it up when it runs again.
-
-- **19 October, 1.5.0** (isolated build, seven new notes): types, lint, format, 173 Node tests,
-  SEO 120 (title ≤ 65, description 25–160, JPEG cards), headers, keyboard 22/22, navigation 3,
-  heading contrast 128 (lowest 5.33:1), creative 191 without exceptions; no new note overflows
-  at 390 px.
+- **19 December, 1.5.0** (isolated, Node 24). Build, types, lint, format, 173 Node tests, headers, SEO 120 and
+  creative 191 passed. Keyboard 21/22. The check expects day initially. With a dark OS theme,
+  a separate Space probe on `/sea` confirmed night → day → night with correct labels.
+  Heading contrast passed 128 checks (lowest 5.33:1), excluding the animated sea. Measured
+  [homepage type](site-review.md#brand-guardrails) at 320, 390 and 1440 px in headless Chrome.
+- **19 October, 1.5.0** navigation 3, no new note overflowed at 390 px.
 - **19 October, 1.4.1:** taps at 4× CPU 0.05–0.08 s on 4G and 3G (were 0.5 s and 1 s).
 - **19 October, 1.4.0** (isolated production build on the Mac, Node 24.21):
   `check-browser-bars` 30/30 and `check-sky-theme` 12 cases, both on the Open water palette.
@@ -120,7 +120,7 @@ Each check appears once, under the date it last passed; move it up when it runs 
   `check-planets`, `check-software-fallback`; `check-dev-sky` before the Moon map was cropped.
 - **11 October:** `check-gull` (47), `check-sound`.
 
-**Production, public reads:** 19 Oct: the footer shows 1.4.0 (the owner's check). 17 Oct:
+**Production, public reads:** 19 Dec, footer 1.5.0 (`ad42298`), [sitemap](seo-and-sharing.md#current-state) and Notebook listing verified. 17 Oct:
 enabled India replay policy, 10% sampling and 30 April expiry verified; actual live recording
 ingestion not checked.
 
@@ -130,9 +130,8 @@ case-study and article images look slightly soft; see [follow-ups.md](follow-ups
 
 **Production, by hand:** 14 Oct 19:07 UTC, schema-1 `page_view` and `section_view` reached
 PostHog redacted; the live relay answers 403 to a missing or foreign Origin, 400 to a bad batch,
-415 to a wrong type and 405 to GET. 13 Oct: the live sitemap lists 11 URLs, and both essays
-are indexable with self-canonicals. Live contact, studio and navigation events, pause and
-Vercel rate limits are not checked.
+415 to a wrong type and 405 to GET. 13 Oct, both essays were indexable with self-canonicals.
+Live contact, studio and navigation events, pause and Vercel rate limits are not checked.
 
 **Network path (19 Oct, Jio):** new `www` addresses 0 stalls in 480; [why](seo-and-sharing.md#owner-setup).
 

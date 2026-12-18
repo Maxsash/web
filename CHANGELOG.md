@@ -3,6 +3,13 @@
 Every version of the site, newest first. Versions follow
 [Semantic Versioning](https://semver.org/); the rules are in [AGENTS.md](AGENTS.md#versioning).
 
+## 1.7.1 — 2026-12-19
+
+### Fixed
+
+- Removed the redundant caption beneath the About portrait. The engraving and image
+  description remain in place.
+
 ## 1.7.0 — 2026-12-19
 
 ### Changed

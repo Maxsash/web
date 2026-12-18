@@ -4,26 +4,27 @@ Updated 19 December 2026. See [AGENTS.md](../AGENTS.md), [tasks](follow-ups.md) 
 
 ## Current state
 
-The [review](site-review.md) is at `fa0aeb3`, system theme test at `eb48b6d` and the service
-headline and direct links at `b916b9e` (v1.6.0). The owner authorised local logical commits on
-main for this session. No pushes or new branches. Production remains at 1.5.0.
+The [website review](site-review.md) led to the service headline and direct links in v1.6.0
+and the results-first Work section and shorter Notebook index in v1.7.0. The owner removed
+the About caption in `978cf1e`. Version 1.7.1 includes that fix and removes its unused style.
+The owner authorised pushing main and its version tags. Production remains at 1.5.0.
 
-The second pass (v1.7.0) brings client results forward, simplifies About and gives the home
-Notebook a paper index. [Core and focused checks](testing.md#latest-results) passed.
-Next come [reader and phone checks](follow-ups.md#website-review). Articles remain published.
+[Patch checks](testing.md#latest-results) cover the build, footer version, About portrait,
+keyboard interaction, headers, SEO and browser layouts. The next steps are
+[reader and phone checks](follow-ups.md#website-review). Articles remain published.
 
-## Local commit and tag
+## Version commit and tag
 
 ```text
-feat: put client results first and simplify the homepage
+fix: finish the About caption removal for v1.7.1
 
-Readers had to pass a drawing before finding the first client outcome.
-Move evidence and case links up and reserve the blue panel for Contact.
-Verified the production build, 173 Node tests, types, lint, formatting, 195 creative
-cases, keyboard navigation, contrast, drawing labels, SEO and headers.
+Remove the unused caption style and record the portrait change in the patch version.
+Verified the build, footer, alt text, types, formatting, lint, 173 Node tests,
+195 browser cases, 120 SEO cases and headers. Keyboard reported 23/23 before
+the idle runner was stopped.
 ```
 
-Annotated tag command `git tag -a v1.7.0 -m "Maxsash Studio 1.7.0"`.
+Annotated tag command `git tag -a v1.7.1 -m "Maxsash Studio 1.7.1"`.
 
 ## Standing context
 

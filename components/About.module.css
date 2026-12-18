@@ -24,11 +24,6 @@
   width: min(100%, 30rem);
   margin: 0;
 }
-.portrait figcaption {
-  max-width: 24rem;
-  margin: 1.5rem auto 0;
-  text-align: center;
-}
 .profiles {
   display: flex;
   flex-wrap: wrap;

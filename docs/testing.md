@@ -100,10 +100,11 @@ blocks its resources from `127.0.0.1`).
 
 ## Latest results
 
-- **19 December, 1.7.0** (isolated, Node 24). Production build, types, lint, format and
-  173 Node tests passed. Headers, SEO 120, keyboard 23/23, navigation 3,
-  drawing labels, creative 195 including both hero shortcuts and the lead result and link
-  inside the first Work viewport at 390 and 1440 px. Heading contrast 144 (minimum 5.33:1)
+- **19 December, 1.7.1** (isolated, Node 24). Production build, types, lint, format and
+  173 Node tests passed. Verified footer version and About alt text with the caption gone.
+  Headers, SEO 120 and creative 195 including both shortcuts and the first Work viewport at 390
+  and 1440 px. Keyboard reported 23/23 before its lingering Node process was stopped.
+- **19 December, 1.7.0** Navigation 3, drawing labels and heading contrast 144 (minimum 5.33:1)
   excluding the animated sea. No horizontal overflow at 320 × 568 or 390 × 844.
 - **19 December, 1.6.0** sky theme 12, software fallback, ship 36/36 and gull 47/47.
 - **19 December, 1.5.0** [baseline typography](site-review.md#brand-guardrails) at 320, 390 and 1440 px.

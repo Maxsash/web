@@ -6,28 +6,21 @@ upkeep runs: [log.md](log.md).
 
 ## Current state
 
-1.4.2 is live (`982e42e` on `main` and `production`). Its subject line carries a stray "then
-run git tag…" phrase; it is pushed, so it stays. `v1.4.2` is tagged locally, not pushed.
-1.4.3 (LinkedIn cards) is committed on `main` (`bfeb5de`, tagged `v1.4.3`) by the agent at the
-owner's request, not pushed. 1.5.0 (seven Notebook notes) is uncommitted, for the owner's
-review. Every check's latest result is in [testing.md](testing.md).
+`main` (`ad42298`, 1.5.0) and tags up to `v1.5.0` are pushed. `production` is at `85aef24`
+(1.4.2, live). On 19 October the owner reworded 1.4.2's subject, which had a stray "then run git
+tag…" phrase, so `982e42e`/`bfeb5de`/`75f15f3` became `85aef24`/`85dee59`/`ad42298` with
+identical files, and `main` and `production` were force-pushed. Any other clone must be reset to
+`origin`, never merged. Releasing 1.5.0 is the owner's step. Every check's latest result is in
+[testing.md](testing.md).
 
-## Seven notes for review (1.5.0, uncommitted)
+## Awaiting release: 1.4.3 and 1.5.0
 
-The owner asked for every blog idea written and marked live. `content/posts/02`–`08` are all
-`status: published`, dated 19 October, written in the owner's first person from recorded
-evidence only (this repo's docs and code, the research report, and the 19 October probes).
-Drafts 02 and 03 lost their editor notes; the claims those notes flagged are now hedged or
-resolved (bundle order is "my best explanation"; the LCP breakdown is "one run's"; the
-function move and the after-fix scores are added). The visitors note covers the brief without
-results. Each has a card from `tools/capture-cards.mjs`. Read especially: the voice, the
-personal details (Jio, the photo's description) and anything you would phrase differently.
-
-Verified in an isolated build: types, lint, format, 173 Node tests, SEO 120, headers, keyboard
-22/22, navigation 3, heading contrast 128, creative 191 without exceptions, no overflow at
-390 px. Suggested commit: `feat: publish seven Notebook notes`, body: the list in
-CHANGELOG 1.5.0, written from recorded evidence; the checks above. Then
-`git tag -a v1.5.0 -m "Release 1.5.0"`.
+- **1.4.3** gives every case study and note a sharp 1200 × 630 JPEG card from the new
+  `tools/capture-cards.mjs`.
+- **1.5.0** publishes seven notes (`content/posts/02`–`08`), written in the owner's first person
+  from recorded evidence; the owner committed them after review. Verified in an isolated
+  build: types, lint, format, 173 Node tests, SEO 120, headers, keyboard 22/22, navigation 3,
+  heading contrast 128, creative 191 without exceptions, no overflow at 390 px.
 
 ## Recent changes
 
@@ -39,12 +32,6 @@ CHANGELOG 1.5.0, written from recorded evidence; the checks above. Then
 - **Bing lengths (1.4.2).** Case-study titles drop the studio suffix; four pages get search
   descriptions under 160 characters; `check-seo` enforces both. Velora's Bing "Indexing
   allowed: No" dates from its 13 October crawl, not from the site.
-- **LinkedIn cards (1.4.3).** Every case study and note has a 1200 × 630 JPEG card in
-  `public/images/cards/`, recaptured sharp at 2× in the Open water palette by the new
-  `tools/capture-cards.mjs`; the old WebP cards are deleted. Verified in an isolated build:
-  types, lint, format, 173 Node tests, SEO 78, headers, keyboard 22/22, navigation 3,
-  creative 191 without exceptions. After release, re-inspect a case study and an article in
-  LinkedIn's Post Inspector.
 
 Not yet possible: no real tagged visit or voluntary replay recording has arrived, so UTM
 ingestion, contact attribution and production replay ingestion stay unverified.
@@ -63,9 +50,9 @@ ingestion, contact attribution and production replay ingestion stay unverified.
 
 ## Next
 
-1. Owner: review the seven notes, commit 1.5.0; push `main` and tags `v1.4.2`, `v1.4.3`,
-   `v1.5.0`; release; re-inspect cards on LinkedIn; Request indexing for the new notes and for
-   Velora on Bing.
+1. Owner: release (`git push origin main:production`); then re-inspect cards in LinkedIn's Post
+   Inspector and Request indexing for the seven notes, plus Velora on Bing. Delete the
+   local `backup-before-reword` branch.
 2. Once real visits arrive: a tagged Instagram/WhatsApp/LinkedIn visit in the Acquisition
    dashboard, then a voluntary replay recording with 30-day retention. Do not fake visits.
 3. Before relying on replay: PostHog provider terms/DPA status.

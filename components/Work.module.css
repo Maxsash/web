@@ -2,8 +2,10 @@
   composes: paper from "./Section.module.css";
   padding-block: 1.5rem 3rem;
 }
-.kicker {
-  composes: kicker from "./Section.module.css";
+.title {
+  composes: title from "./Section.module.css";
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--rule-strong);
 }
 .group {
   composes: kicker from "./Section.module.css";
@@ -13,7 +15,7 @@
 }
 .feature {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
   gap: clamp(2rem, 6vw, 6rem);
   padding-block: 2.5rem 4rem;
   align-items: center;
@@ -22,13 +24,12 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(2rem, 5vw, 5rem);
-  align-items: start;
-  padding-block: 1rem 4.5rem;
+  padding-block: 1rem 3rem;
 }
 .entry {
   display: grid;
   gap: 1.5rem;
-  align-content: start;
+  grid-template-rows: 1fr auto;
 }
 .rows {
   padding-block: 0.5rem 4.5rem;
@@ -85,29 +86,16 @@
   composes: caption from "./Section.module.css";
 }
 .description h3 {
-  font-size: clamp(2.5rem, 4.5vw, 5rem);
-  line-height: 1;
-  margin-bottom: 1.5rem;
+  font-size: clamp(1.9rem, 2.8vw, 3rem);
+  line-height: 1.08;
 }
-.entry h3 {
-  font-size: clamp(2rem, 2.8vw, 3rem);
-  line-height: 1;
-  margin-bottom: 1.25rem;
+.feature h3 {
+  font-size: clamp(2.25rem, 4.5vw, 5rem);
 }
-.description p:not(.kicker, .proof),
-.entry p:not(.kicker, .proof) {
+.summary {
   color: var(--ink-2);
-  line-height: 1.7;
   max-width: 32rem;
-}
-.description .summary {
-  font-size: 1.25rem;
-  color: var(--ink);
-  margin-bottom: 1rem;
-}
-.entry .summary {
-  color: var(--ink);
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.65rem;
 }
 .system {
   display: block;
@@ -184,7 +172,7 @@
   .feature,
   .grid {
     grid-template-columns: 1fr;
-    padding-block: 2.5rem;
+    padding-block: 2rem;
     gap: 2rem;
   }
   .grid {

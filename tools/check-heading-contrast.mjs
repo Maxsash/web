@@ -40,7 +40,7 @@ await withBrowser({ name: "heading-contrast", flags: NO_GPU_FLAGS }, async ({ se
               const value = channel / 255;
               return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
             }).reduce((sum, value, index) => sum + value * [0.2126, 0.7152, 0.0722][index], 0);
-            return [...document.querySelectorAll("#work-heading, #work h3, #about-heading, #contact-heading")].map((heading) => {
+            return [...document.querySelectorAll("#work-heading, #work h3, #about-heading, #contact-heading, #notebook-title")].map((heading) => {
               heading.style.transition = "none";
               const style = getComputedStyle(heading);
               let opacity = 1;
@@ -59,7 +59,7 @@ await withBrowser({ name: "heading-contrast", flags: NO_GPU_FLAGS }, async ({ se
               return { text: heading.textContent.trim(), opacity, ratio: (levels[1] + 0.05) / (levels[0] + 0.05), minimum: large ? 3 : 4.5 };
             });
           })()`);
-          assert.ok(headings.length >= 6, "All reported headings must be checked");
+          assert.equal(headings.length, 9, "Check all four sections and five projects");
           records.push(
             ...headings.map((heading) => ({ width, theme, reducedMotion, arrived, ...heading })),
           );

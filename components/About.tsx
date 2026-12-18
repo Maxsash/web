@@ -9,17 +9,16 @@ export default function About() {
   const [first, last] = site.owner.split(" ");
   return (
     <section id="about" className={styles.section} aria-labelledby="about-heading">
-      <header className={section.header}>
+      <header>
         <Kicker>About</Kicker>
         <h2 id="about-heading" className={styles.name}>
           {first} <br />
           {last}.
         </h2>
         <p className={section.lede}>
-          A founding engineer with more than five years in backend and real-time systems. I have led
-          whole systems from the first plan to the deployed product; Maxsash Studio is where I build
-          them now, from the drawing underneath to the finished thing. Working with me means talking
-          to the person who writes the code.
+          When you contact Maxsash, you talk to the person who writes the code. I’ve spent more than
+          five years building backend and real-time systems. I’ll work with you from the first
+          sketch through launch and hand over the code and accounts.
         </p>
         <dl className={section.facts}>
           {aboutFacts.map(({ term, detail }) => (

@@ -9,25 +9,17 @@ import styles from "./Work.module.css";
 type Props = { project: Project; number: number; lead?: boolean };
 
 export default function ProjectFeature({ project, number, lead = false }: Props) {
-  const { headline, tagline } = project;
   const label = formatIndex(number);
   return (
     <article className={lead ? styles.feature : styles.entry} aria-label={project.title}>
-      <ProjectPlate id={project.slug} visual={project.visuals[0]} label={label} />
-      <div className={lead ? styles.description : undefined}>
-        <Kicker className={styles.kicker}>{`${label} / ${project.kicker}`}</Kicker>
-        <h3>{headline}</h3>
-        {tagline && (
-          <p className={styles.summary}>
-            {tagline[0]}
-            <br />
-            {tagline[1]}
-          </p>
-        )}
-        <p>{project.summary}</p>
+      <div className={styles.description}>
+        <Kicker>{`${label} / ${project.kicker}`}</Kicker>
+        <h3>{project.title}</h3>
         <p className={section.proof}>{project.proof}</p>
+        <p className={styles.summary}>{project.summary}</p>
         <CaseStudyLink project={project} />
       </div>
+      <ProjectPlate id={project.slug} visual={project.visuals[0]} label={label} />
     </article>
   );
 }

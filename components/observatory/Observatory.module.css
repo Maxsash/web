@@ -451,117 +451,6 @@
   max-width: 21rem;
   margin-top: 1.5rem;
 }
-.textLink {
-  display: inline-flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2rem;
-  min-height: 44px;
-  text-decoration: none;
-  border-bottom: 1px solid currentColor;
-  padding-block: 0.7rem;
-  margin-top: 1.3rem;
-  font-size: 0.8rem;
-}
-.textLink:hover {
-  color: var(--accent);
-}
-.publication {
-  background: var(--band);
-  color: var(--band-ink);
-  padding: 4rem var(--obs-gutter) 5rem;
-  position: relative;
-  overflow: hidden;
-}
-.compass {
-  position: absolute;
-  top: 8rem;
-  left: 40%;
-  width: 12rem;
-  height: auto;
-  fill: none;
-  stroke: var(--band-ink);
-  stroke-width: 0.7;
-  opacity: 0.45;
-  pointer-events: none;
-}
-.compass .needle {
-  fill: color-mix(in oklab, var(--band-ink) 9%, transparent);
-  stroke-width: 1;
-  transform-box: view-box;
-  transform-origin: 50% 50%;
-  rotate: calc((var(--progress) - 0.5) * var(--turn));
-}
-.publicationTop {
-  composes: drawnRule from "../Section.module.css";
-  --drawn-rule: var(--band-rule);
-  display: flex;
-  justify-content: space-between;
-  font: 0.6rem/1.7 var(--font-sans);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding-bottom: 3rem;
-  padding-top: 1rem;
-}
-.publicationBody {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 4rem;
-  align-items: end;
-}
-.publicationBody > div > p {
-  max-width: 20rem;
-  font-size: 0.88rem;
-  line-height: 1.8;
-  color: var(--band-muted);
-  margin-top: 1.6rem;
-}
-.entries {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid var(--band-rule);
-}
-.entries li {
-  border-bottom: 1px solid var(--band-rule);
-}
-.entries a {
-  display: grid;
-  gap: 0.3rem;
-  min-height: 44px;
-  padding-block: 1.2rem;
-  text-decoration: none;
-}
-.entries a:hover strong {
-  color: var(--band-accent);
-}
-.entries a:focus-visible,
-.publication .textLink:focus-visible {
-  outline: 2px solid var(--band-accent);
-  outline-offset: 4px;
-}
-.entries strong {
-  font: 400 1.5rem/1.25 var(--font-display);
-}
-.entries span {
-  font: 0.6rem/1.7 var(--font-sans);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--band-muted);
-}
-.publication h2 {
-  font-size: clamp(3.8rem, 8.5vw, 8.5rem);
-  line-height: 0.97;
-  max-width: 12ch;
-}
-.publication .textLink {
-  color: var(--band-ink);
-}
-@media (max-width: 72rem) {
-  .compass {
-    display: none;
-  }
-}
 @media (max-width: 760px) {
   .story {
     height: 170svh;
@@ -657,19 +546,6 @@
     font-size: 1.1rem;
     max-width: 17rem;
     margin-top: 1.5rem;
-  }
-  .publication {
-    padding-block: 2.5rem 3rem;
-  }
-  .publicationTop {
-    font-size: 0.47rem;
-  }
-  .publicationBody {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-  .publication h2 {
-    font-size: clamp(3.4rem, 13vw, 5rem);
   }
 }
 @media (max-height: 620px) {

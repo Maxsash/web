@@ -65,7 +65,7 @@ for "Play waves". Open ideas are in [follow-ups.md](follow-ups.md).
 | About       | Hover the medal                 | engraving scratch (`engrave`) | Lines return (existed)                                      | `Portrait.tsx`                             |
 | Contact     | Copy the address                | stamp (`success`) or thud (`refusal`) | "Address copied." (existed); copy cursor            | `copy-text.ts`                             |
 | Notebook    | The compass passes (desktop)    | dial ticks, like the medal | The needle swings 60° across the pass                          | `Compass.tsx`                              |
-| Notebook    | The band's rule arrives         |                           | The rule draws left to right                                    | `Section.module.css` (`drawnRule`)         |
+| Notebook    | The index rule arrives          |                           | The rule draws left to right                                    | `Section.module.css` (`drawnRule`)         |
 | Posts       | Reading                         |                           | A magenta bookmark ribbon lengthens with the page               | `ScrollMark.tsx`                           |
 | Posts       | The author line arrives         | quill flourish (`end`)    |                                                                 | `ArticleParts.tsx`                         |
 | Studio      | A starting sea                  | chart pin, 8 ms (`preset`) | The chip for the current sea stays pressed (`aria-pressed`)    | `SeaStudio.tsx`                            |

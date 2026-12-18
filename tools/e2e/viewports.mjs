@@ -63,6 +63,28 @@ export async function runViewportCaptures(ctx) {
       const clip = await evaluate(
         "(()=>{const r=document.getElementById('work').getBoundingClientRect();return {x:0,y:r.top+scrollY,width:innerWidth,height:r.height,scale:1};})()",
       );
+      const lead = await evaluate(`(() => {
+        const work = document.getElementById("work");
+        const first = work.querySelector("article");
+        const link = first.querySelector("a");
+        const result = first.querySelector("h3 + p");
+        const start = work.getBoundingClientRect().top;
+        return {
+          outcome: Math.round(result.getBoundingClientRect().top - start),
+          linkBottom: Math.round(link.getBoundingClientRect().bottom - start),
+          linkBeforePlate: !!(link.compareDocumentPosition(first.querySelector("figure")) & Node.DOCUMENT_POSITION_FOLLOWING)
+        };
+      })()`);
+      results.push({
+        name: "first-work-viewport",
+        width,
+        ...lead,
+        pass:
+          lead.linkBeforePlate &&
+          lead.outcome >= 0 &&
+          lead.outcome < lead.linkBottom &&
+          lead.linkBottom <= height,
+      });
       const shot = await send("Page.captureScreenshot", {
         format: "png",
         captureBeyondViewport: true,

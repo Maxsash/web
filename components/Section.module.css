@@ -3,22 +3,14 @@
   color: var(--ink);
   padding-inline: clamp(1.25rem, 6vw, 7rem);
 }
-.header {
-  --title-size: clamp(3.5rem, 9vw, 8.5rem);
-  padding-block: clamp(3rem, 9vw, 8rem) 2.5rem;
-  max-width: 58rem;
+.title {
+  font-size: clamp(2.125rem, 4vw, 4rem);
 }
 .kicker {
   font-family: var(--font-sans);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
+  font-weight: 550;
   margin-bottom: 1.2rem;
-}
-.header h2 {
-  font-size: var(--title-size);
-  line-height: 0.95;
-  margin-bottom: 2rem;
 }
 :global(html[data-feedback]) .kicker[data-arrive]:not([data-arrived]) {
   clip-path: inset(0 100% 0 0);
@@ -60,7 +52,7 @@
 .plateHead,
 .caption {
   font-family: var(--font-sans);
-  font-size: 0.7rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.08em;
 }
 .plateHead {
@@ -90,14 +82,14 @@
 }
 .facts dt {
   font-family: var(--font-sans);
-  font-size: 0.7rem;
+  font-size: 0.8125rem;
   letter-spacing: 0.08em;
   color: var(--ink-2);
   align-self: center;
 }
 .facts dd {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
 }
 .proof {
   margin-block: 1.25rem 0.75rem;
@@ -105,7 +97,7 @@
   border-left: 2px solid var(--accent);
   max-width: 30rem;
   color: var(--ink);
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.55;
 }
 .link {
@@ -113,11 +105,6 @@
   align-items: center;
   min-height: 44px;
   text-underline-offset: 0.3em;
-}
-@media (max-width: 48rem) {
-  .header {
-    padding-top: 3.5rem;
-  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .link {

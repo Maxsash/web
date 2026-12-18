@@ -64,7 +64,7 @@ Phone sizes are emulated. No field speed, conversion lift or accessibility confo
 | Accessibility | 8 | Skip link, pause, still and fallback views help. A 44 px high link can still have a hard-to-read label. |
 | Brand consistency | 9 | Sea, engineering drawings and chart paper feel related. Repeated slogans weaken the direct voice of the project details. |
 
-## Proposed changes in order
+## Response to the feedback
 
 ### 1. The first screen
 
@@ -76,23 +76,11 @@ owner about native scrolling with an optional drawing control before changing ge
 
 ### 2. Let clients recognise their problem
 
-W5 and W6 value the projects. D3 and D5 explain why they take effort. In `components/Work.tsx`,
-try “Selected work” and drop the repeated project inventory. In `components/ProjectFeature.tsx`
-place the result and case link ahead of the diagram in reading order. Keep the three drawings,
-two personal rows and Velora lead for the first test. Use the existing detail pages for depth.
-
-| Card | Lead with this evidence from [project content](../content/projects.ts) |
-| --- | --- |
-| [Velora Rights](https://www.maxsash.com/work/velora-rights) | In one month, search brought the law practice a new client and five internship applications. The owner can publish without a developer. |
-| [Business operations](https://www.maxsash.com/work/business-operations) | Four businesses with teams of 2–12 joined. An owner can set a daily price once and use it across the business. |
-| [Intrusion detection](https://www.maxsash.com/work/intrusion-detection) | Operators see alerts beside live video. The system was deployed at five sites over a year and a half. |
-
-The case pages already put proof before the figure. Keep the brief and outcome framing there.
-If the homepage still feels long, test smaller diagrams there with full-size versions on the
-case pages. The [portfolio](https://ctrl-alt-yash.github.io/portfolio/) serves recruiters.
-Try opening About with “I’m Yash. When you contact Maxsash, you’re talking to the person who
-writes the code.” Keep the handover detail in Contact so clients know they get the accounts
-and source code. Retain the concise invitation to send an idea, audience and target date.
+W5 and W6 value the projects. D3 and D5 explain why they took effort to read.
+The [current layout](architecture.md#studio-and-content) puts the result and case link
+before each system drawing. At 390 × 844 the lead result now starts 243 px into Work
+and the link ends at 490 px. The [project copy](../content/projects.ts) draws on existing
+case evidence. About names the person responsible for the code and handover.
 
 ### 3. Put Yash’s voice back in the Notebook
 
@@ -109,6 +97,8 @@ structured data, preview cards and indexing together. Nothing has been withdrawn
 
 ### Brand guardrails
 
+These are the original proposals for v1.5.0. The current design keeps the fonts and palette,
+uses fluid headline sizes to leave room for the boat and groups the two links by the offer.
 The posts disclosed AI use. W7 flagged type variety, D1 flagged writing and D2 loved the gull.
 Nobody singled out the palette. My concern is the repeated tiny label, oversized slogan and
 explanation. At 1440 px, “Ideas, made tangible” gets 130 px and “Written as I build” gets 122 px.
@@ -117,7 +107,7 @@ At 390 px the Notebook label gets 7.52 px. Vary the composition by what visitors
 | Element | First test with the existing [tokens](../app/globals.css) |
 | --- | --- |
 | Display | Keep Montagu Slab at 450. Try 40–48 px for the mobile offer and 30–36 px for section headings. Keep the gold slant on _Math._ |
-| Text | Rethink Sans 400 at 16–18 px. Try 14–16 px medium navigation and controls in sentence case. The phone nav is 10.08 px today. Reserve Reddit Mono for data and code. |
+| Text | Rethink Sans 400 at 16–18 px. Try 14–16 px medium navigation and controls in sentence case. The original phone nav was 10.08 px. Reserve Reddit Mono for data and code. |
 | Work | Let “Velora Rights” lead, followed by the search result and drawing. Use the pennant rule to mark the result. Keep technical labels inside drawings. |
 | Contact | Try deep ink on a solid sail-cream link (10.50:1) beside underlined Work. Give the blue panel to Contact and test a ruled paper index for the home Notebook. Keep the separate blog design. |
 | Colour | Ink on paper is 10.42:1, cream on day blue 5.33:1 and night ink on night paper 14.86:1. Gold on day blue is 3.73:1. Use cream for small labels. These are solid pairs only. Check moving highlights behind the offer across seeds. |

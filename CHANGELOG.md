@@ -3,6 +3,14 @@
 Every version of the site, newest first. Versions follow
 [Semantic Versioning](https://semver.org/); the rules are in [AGENTS.md](AGENTS.md#versioning).
 
+## 1.7.0 — 2026-12-19
+
+### Changed
+
+- Selected work now opens with project names, client results and links before the drawings.
+  About explains who builds the project and what the client receives. The home Notebook
+  is a compact paper index, leaving the blue panel for Contact.
+
 ## 1.6.0 — 2026-12-19
 
 ### Changed

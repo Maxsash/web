@@ -34,7 +34,7 @@
 }
 .copy,
 .reach [role="status"] {
-  font: 0.7rem/1.6 var(--font-sans);
+  font: 0.875rem/1.6 var(--font-sans);
   letter-spacing: 0.04em;
 }
 .reach [role="status"] {
@@ -63,7 +63,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font: 0.8rem/1.6 var(--font-sans);
+  font: 1rem/1.6 var(--font-sans);
   letter-spacing: 0.02em;
   text-underline-offset: 0.35em;
 }
@@ -99,7 +99,7 @@
 .aside {
   color: var(--band-muted);
   line-height: 1.7;
-  font-size: 0.95rem;
+  font-size: 1rem;
 }
 .steps p {
   max-width: 22rem;

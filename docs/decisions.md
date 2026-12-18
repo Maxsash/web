@@ -158,7 +158,7 @@ How the code is built: [architecture.md](architecture.md).
   mail app).
 - **Elsewhere is gone.** Its links live in About; the shore shows the email and the studio's
   channels, so every page ends with a way to write. Its compass moved into the home Notebook
-  band (desktop only, 72rem and up).
+  index (desktop only, 72rem and up).
 - **Lead with the offer** (owner requested the feedback pass, 19 December 2026).
   Visitors remembered the sea and missed what they could commission. The headline uses
   `site.offer` and `site.promise`. Contact Yash and View work skip the drawing directly.
@@ -168,7 +168,7 @@ How the code is built: [architecture.md](architecture.md).
   and production evidence. Never invent performance or customer figures.
 - **Work shows five projects** (owner, 9 October 2026). Client work: Velora Rights as the lead
   spread, then business operations and real-time intrusion detection (order from 10 October:
-  closest to what a small-business client buys). Then "Of my own": the wedding platform, then
+  closest to what a small-business client buys). Then "Personal projects" with the wedding platform, then
   Household Hub.
 - **Velora Rights leads Work** (9 October 2026, reconfirmed 11 October): the offer itself, a
   paying client and a business outcome. The wedding platform's strengths are engineering, which
@@ -179,13 +179,11 @@ How the code is built: [architecture.md](architecture.md).
   to Contact, not page length. Rejected: all work behind a click (the proof is the pitch), and
   lead plus four rows (loses both system drawings). `/work` stays a redirect until there are
   more than about six projects.
-- **A card is a hook, the case study is the depth** (10 October 2026). Each card: plate,
-  headline, one summary, one **proof** line and "Read the case study →". Role, stack, dates
-  and demo links live on the case study. Proof lines use the owner's figures; small numbers are
-  shown as evidence that the work is real and used, while headline and summary carry scope.
-- **Every client card is a system drawing** (owner, 11 October 2026). Velora's pale screenshot
-  moved under its drawing on the case study. The Work lede says why: "I am a backend engineer
-  first, so the client work is shown as the system underneath".
+- **Put client results first** (19 December 2026, implementing the owner's feedback request).
+  Readers valued the figures but had to scroll past drawings to find them. Show the project
+  name, evidence, short explanation and case link before the drawing. Keep role, stack, dates
+  and demos on the case page. The owner's choice of system drawings still stands, with the
+  Velora screenshot below its drawing on the case page.
 - **Show private systems through their real boundaries** (owner, 11 October 2026). Business
   operations: selectable modules, adaptable insights, privacy, accessible workflows, a build
   of about six months. Intrusion detection: local LAN computing, a minimum-data notification
@@ -221,8 +219,8 @@ How the code is built: [architecture.md](architecture.md).
   arc, Tikamgarh and coordinates below) whose ring turns as it passes, and an engraving of 72
   lines of Home water lifted by the photo's light that prints in and sinks back as the medal
   scrolls. Not chosen: a beaded coin, a bolted porthole, a navigator's log, a wave squiggle.
-- **One name:** the publication is the **Notebook**, once in the header and once as a home
-  section showing the three newest entries.
+- **The Notebook** (19 December 2026, feedback pass). Use a paper index of the three newest
+  entries on home so Contact stands out in blue. Keep the separate publication design.
 - **One `<main>`**, the footer outside it as contentinfo, no whole-section links around
   headings, one `<article>` per essay.
 - **The commit-log card** shows the three newest commits, no counts or charts (a "24 commits

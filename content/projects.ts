@@ -11,7 +11,6 @@ export type Project = {
   kind: "client" | "personal";
   headline: string;
   kicker: string;
-  tagline?: readonly [string, string];
   summary: string;
   description?: string;
   proof: string;
@@ -40,12 +39,12 @@ export const projects: Project[] = [
     kind: "client",
     headline: "Built to be found.",
     kicker: "A client's law practice",
-    tagline: ["Found through search.", "Edited without a developer."],
     summary:
-      "The website for an Indian intellectual property law practice, a profession that may not advertise, built so search engines and AI assistants find it and its owner publishes without a developer.",
+      "I built a website for an Indian intellectual property law practice. The owner can publish articles and update practice guides without asking a developer.",
     description:
       "Website for an Indian IP law practice that may not advertise, built so search engines and AI assistants find it and its owner publishes without a developer.",
-    proof: "In a single month, from search alone: five internship applications and a new client.",
+    proof:
+      "In one month, search alone brought the practice a new client and five internship applications.",
     role: "Solo developer",
     period: "June – August 2026",
     construction: "Next.js · MDX · JSON-LD",
@@ -122,10 +121,10 @@ export const projects: Project[] = [
     headline: "Off paper, into one system.",
     kicker: "A client's SaaS product",
     summary:
-      "Modular operations software for teams moving off paper: clients choose and pay for what they need, their data stays separate, and practical insights adapt to the modules they use.",
+      "Owners choose which parts of the business to manage, from sales to stock. They can set a daily price once and use it across the business.",
     description:
       "Modular operations software for teams moving off paper: clients pay for the modules they need, their data stays separate, and insights adapt to what they use.",
-    proof: "Four businesses onboarded, with teams of 2 to 12.",
+    proof: "Four businesses joined, with teams of 2 to 12 people.",
     role: "CTO, founding engineer",
     duration: "About six months",
     construction: "Python · React · PostgreSQL · LLMs",
@@ -197,10 +196,10 @@ export const projects: Project[] = [
     headline: "A cable that raises the alarm.",
     kicker: "A client's security system",
     summary:
-      "Fibre-optic sensing turned into live security alerts: Raspberry Pis detect anomalies on private LANs; only alert details reach the notification server, while operators see events beside switchable CCTV and webcam video.",
+      "Software at each site turns signals from fibre-optic cables into alerts. Operators see the location on a map alongside live video.",
     description:
       "Fibre-optic sensing turned into live security alerts: Raspberry Pis detect anomalies on private LANs, and operators see events beside CCTV and webcam video.",
-    proof: "Deployed at five sites over a year and a half.",
+    proof: "The system went live at five sites over a year and a half.",
     role: "Founding engineer, lead developer",
     duration: "About eight months",
     construction: "Spring Boot · InfluxDB · PostgreSQL · AWS · Raspberry Pi · React",
@@ -274,7 +273,6 @@ export const projects: Project[] = [
     kind: "personal",
     headline: "Less to remember.",
     kicker: "Everyday operations",
-    tagline: ["A little less remembering.", "A little more living."],
     summary:
       "Rent, tenants and household spending in one place, with reminders sent over WhatsApp and handwritten expense slips read into entries you review.",
     proof: "Runs a family's rent and spending; its users include a grandmother.",

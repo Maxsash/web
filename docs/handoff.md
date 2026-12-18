@@ -4,31 +4,26 @@ Updated 19 December 2026. See [AGENTS.md](../AGENTS.md), [tasks](follow-ups.md) 
 
 ## Current state
 
-[Website review](site-review.md) committed locally at `fa0aeb3`. The owner authorised logical
-commits on main for this session. No branches or pushes. Production remains at 1.5.0.
-Keep the sea, make the offer and contact paths obvious, then bring project results forward.
-Article rewrites and withdrawals remain for the owner.
+The [review](site-review.md) is at `fa0aeb3`, system theme test at `eb48b6d` and the service
+headline and direct links at `b916b9e` (v1.6.0). The owner authorised local logical commits on
+main for this session. No pushes or new branches. Production remains at 1.5.0.
 
-## First screen
+The second pass (v1.7.0) brings client results forward, simplifies About and gives the home
+Notebook a paper index. [Core and focused checks](testing.md#latest-results) passed.
+Next come [reader and phone checks](follow-ups.md#website-review). Articles remain published.
 
-The system theme checks are committed at `eb48b6d`. The hero now leads with the service
-and links directly to Contact and Work. Phone checks prompted a tighter header at larger text
-sizes. The [checks](testing.md#latest-results) passed. Work and the Notebook index are
-next in a separate commit. Stop the local server
-and remove `/private/tmp/maxsash-home.AbioKc` after the review builds.
-
-## Suggested commit
+## Local commit and tag
 
 ```text
-feat: lead with the studio offer and direct links to contact and work
+feat: put client results first and simplify the homepage
 
-Make the services legible without requiring visitors to scroll through the drawing.
-Preserve the sea, the signature and the approved mobile stages. Verified both shortcuts,
-193 creative cases and 23 keyboard checks. After adjusting the large-text layout,
-all 36 ship and 47 gull checks passed.
+Readers had to pass a drawing before finding the first client outcome.
+Move evidence and case links up and reserve the blue panel for Contact.
+Verified the production build, 173 Node tests, types, lint, formatting, 195 creative
+cases, keyboard navigation, contrast, drawing labels, SEO and headers.
 ```
 
-Tag with `git tag -a v1.6.0 -m "Maxsash Studio 1.6.0"`.
+Annotated tag command `git tag -a v1.7.0 -m "Maxsash Studio 1.7.0"`.
 
 ## Standing context
 

@@ -10,17 +10,12 @@ The [review](site-review.md) records the 1.5.0 baseline. The owner authorised im
 - [ ] **Reader check.** Give five fresh readers including owners and researchers five seconds on
       home. Ask what they can hire Yash for, then have them find related work and a way to write.
       Record confusion, taps and wrong turns without prompting them about the sea.
-- [ ] **Quick edits** (each estimated under an hour before QA). Shorten Work, lead About with
-      direct access to Yash and replace generic card copy with the existing evidence.
-- [ ] Test the [type and colour proposal](site-review.md#brand-guardrails) with existing fonts.
 - [ ] On physical phones try both shortcuts from Sea with enlarged text, bright water,
       day and night, landscape and reduced motion. Check that the sail clears the links.
-- [ ] **Second build.** Put proof before diagrams. At 390 × 844 the first client outcome
-      and case link should fit in the first Work viewport. Check all five case links.
-- [ ] **Validate.** Run [core checks](testing.md#rules), heading contrast, drawing labels and
-      real phone swipes. Repeat with five new readers. Aim for four who name the service
-      and find contact unaided. Compare [journeys](telemetry.md) excluding testers and owners.
-      Count actual enquiries separately. Revisit forced scrolling if people still get stuck.
+- [ ] Aim for four of five readers to name the service and find contact unaided. Compare
+      [journeys](telemetry.md) excluding testers and owners. Count actual enquiries separately.
+      Revisit forced scrolling if readers still get stuck. Listen for the typing sound they
+      mentioned before changing the audio.
 
 ## Owner
 
@@ -47,8 +42,8 @@ The [review](site-review.md) records the 1.5.0 baseline. The owner authorised im
 
 ## Investigate
 
-- [ ] **Phone length.** Recheck after the Work changes. Earlier baseline was 14.7 screens,
-      Work 4.8 and Contact at 8.1. The owner's iPhone felt smooth but long.
+- [ ] **Phone length.** Check the owner's iPhone again. Contact starts 6.8 screens down
+      at 390 × 844 in emulation. Try smaller drawings if Work still feels long.
 - [ ] **Performance.** Field data first (none yet). Then, from the owner's traces: four blocking
       CSS files (23 KiB, est. 310–410 ms), Math render delay varying 620–1630 ms, a first-run
       TBT outlier (330 ms against 50/140), unused JS 54 KiB, legacy JS 14 KiB. Trace before

@@ -2,7 +2,7 @@
 
 import { type CSSProperties, useRef } from "react";
 import { useDialSound } from "@/components/sound/useDialSound";
-import styles from "./observatory/Observatory.module.css";
+import styles from "./NotebookSection.module.css";
 
 const TURN = 60;
 const turning = { "--turn": `${TURN}deg` } as CSSProperties;

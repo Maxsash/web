@@ -100,19 +100,19 @@ blocks its resources from `127.0.0.1`).
 
 ## Latest results
 
-- **19 December, 1.6.0** (isolated, Node 24). Build, types, lint, format, 173 Node tests,
-  headers, SEO 120, creative 193 (including direct Work and Contact taps), keyboard 23/23,
-  sky theme 12 and software fallback passed. Ship 36/36 and gull 47/47 on final enlarged type.
-- **19 December, 1.5.0** heading contrast 128 (lowest 5.33:1), excluding the animated sea.
-  [Baseline typography](site-review.md#brand-guardrails) measured at 320, 390 and 1440 px.
-- **19 October, 1.5.0** navigation 3, no new note overflowed at 390 px.
+- **19 December, 1.7.0** (isolated, Node 24). Production build, types, lint, format and
+  173 Node tests passed. Headers, SEO 120, keyboard 23/23, navigation 3,
+  drawing labels, creative 195 including both hero shortcuts and the lead result and link
+  inside the first Work viewport at 390 and 1440 px. Heading contrast 144 (minimum 5.33:1)
+  excluding the animated sea. No horizontal overflow at 320 × 568 or 390 × 844.
+- **19 December, 1.6.0** sky theme 12, software fallback, ship 36/36 and gull 47/47.
+- **19 December, 1.5.0** [baseline typography](site-review.md#brand-guardrails) at 320, 390 and 1440 px.
 - **19 October, 1.4.1:** taps at 4× CPU 0.05–0.08 s on 4G and 3G (were 0.5 s and 1 s).
 - **19 October, 1.4.0** (isolated production build on the Mac, Node 24.21):
   `check-browser-bars` 30/30 on the Open water palette.
 - **17 October, 1.4.0:** acquisition 6, telemetry 20 and replay 38, provider traffic
   intercepted; all seven live acquisition queries run without warnings. No synthetic events.
-- **17 October, 1.3.0** (sandbox with local copies of the same font faces): studio plate 8,
-  drawing labels.
+- **17 October, 1.3.0** (sandbox with local copies of the same font faces): studio plate 8.
 - **17 October, 1.2.0:** privacy controls inspected at 390×844; native select, Tab/Space
   refusal and no horizontal overflow verified. Real production replay ingestion unverified.
 - **12 October:** `check-moon`, `check-moon-detail`, `check-moon-sea`, `check-stars`,

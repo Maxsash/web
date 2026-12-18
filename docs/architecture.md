@@ -379,15 +379,14 @@ origin sending JSON (so another website cannot write files while the dev server 
   the first project is the lead; `caseStudyPath`, `caseStudyTitle` and `searchDescription`), `work/<slug>.md` (each case study's prose,
   body only: the file name is the slug; loaded by `case-studies.ts` with `parseMarkdown`),
   `about.ts` (the about facts), `notebook.ts` (the approved essays' copy and captions).
-- Homepage sections are one component each: `Work` (the lead through `ProjectFeature`, then a
-  grid of the other client projects, then the personal ones as `ProjectRow`s; a card is plate,
-  headline, one summary, the proof line and `CaseStudyLink`; `ProjectPlate` is the figure,
-  shared with the case-study page), `About`, `Contact` (with `CopyButton`, which shares `copy-text.ts` with the
-  studio's "Copy link"), `NotebookSection` (the three newest entries from `latestNotes`, and the
-  compass). `components/Section.module.css` is their one copy of the section header (its size
-  in `--title-size`), kicker (and its arrival), lede, a rule that draws itself (`drawnRule`),
-  accent index numbers, facts list, plate (head and caption) and link; the section modules
-  `composes` from it. `Kicker` is the kicker paragraph that arrives.
+- `Work` renders the lead and the other two client projects through `ProjectFeature`.
+  Each name, proof, summary and `CaseStudyLink` precedes the shared `ProjectPlate`.
+  Personal projects use `ProjectRow`. `About` introduces the engineer and handover.
+  `Contact` includes `CopyButton`, sharing `copy-text.ts` with the studio's "Copy link".
+  `NotebookSection` uses `latestNotes` for three links. Its own CSS module styles the
+  paper index and desktop `Compass`. The blog keeps its Observatory layout.
+  `components/Section.module.css` supplies titles, `Kicker` arrivals, the animated
+  `drawnRule`, lede, proof line, index numbers, facts, plate and link styles.
 - **Case studies** (`app/work/[slug]/page.tsx`, `app/work/CaseStudy.module.css`): a running head
   (`StudioNav`, shared with the Notebook; it marks Work on `/work/*` and Notebook on `/blog*`),
   the headline with summary, proof and facts (reading time from `readingMinutes` in

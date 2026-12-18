@@ -1,39 +1,29 @@
 import Compass from "@/components/Compass";
 import NotebookLink from "@/components/NotebookLink";
 import { latestNotes, noteMeta } from "@/content/posts";
-import styles from "./observatory/Observatory.module.css";
+import section from "./Section.module.css";
+import styles from "./NotebookSection.module.css";
 
 const SHOWN = 3;
 
 export default function NotebookSection() {
   return (
     <section id="notebook" className={styles.publication} aria-labelledby="notebook-title">
-      <Compass />
-      <div className={styles.publicationTop} data-arrive>
-        <span>The navigator’s notebook</span>
-        <span>Observations & constructions</span>
-      </div>
-      <div className={styles.publicationBody}>
-        <div>
-          <h2 id="notebook-title">
-            Written <br />
-            as I build.
-          </h2>
-          <p>
-            What broke, what I measured and what I learned while building. With a few studies of the
-            sea and the studio’s mark.
-          </p>
-          <NotebookLink className={styles.textLink} href="/blog">
-            Open the notebook <span aria-hidden="true">↗</span>
-          </NotebookLink>
-        </div>
+      <header className={styles.heading} data-arrive>
+        <h2 id="notebook-title" className={section.title}>
+          From the Notebook
+        </h2>
+        <NotebookLink className={styles.link} href="/blog">
+          All notes ↗
+        </NotebookLink>
+      </header>
+      <div className={styles.body}>
+        <Compass />
         <ul className={styles.entries} aria-label="From the notebook">
           {latestNotes(SHOWN).map((note) => (
             <li key={note.slug}>
               <NotebookLink href={`/blog/${note.slug}`}>
-                <span>
-                  Field note {note.number} · {note.topic}
-                </span>
+                <span>{note.topic}</span>
                 <strong>{note.title}</strong>
                 <span>{noteMeta(note.kind, note.minutes)}</span>
               </NotebookLink>
